@@ -1,6 +1,8 @@
 # Academic Research Skills | 学术研究 Skills
 
-Reusable AI agent workflows for literature reviews and academic presentations, adapted from a Scott Cunningham demonstration of AI-assisted research and deck design, with additional evidence-verification and quality-control safeguards. This is an independent adaptation, not an official Cunningham release.
+## Overview
+
+A collection of reusable AI Agent Skills designed to support academic literature reviews and research presentations, with an emphasis on evidence verification, scholarly synthesis, narrative coherence, and iterative quality control.
 
 ## Contents / 文件结构
 
@@ -33,5 +35,9 @@ Examples:
 ## Scope and limitations
 
 No external executable scripts, credentials, private research files, or paper PDFs are included. Actual search, access, compilation, rendering and publication depend on the host agent's tools and permissions. The workflows require explicit disclosure of unavailable checks and incomplete results. No license is designated; the repository owner may choose one before public distribution.
+
+## Acknowledgements
+
+This project draws inspiration from Scott Cunningham’s demonstrations of AI-assisted academic research and presentation design. The workflows and skill definitions were independently developed and extended for broader academic applications.
 
 Version: 1.0.0
