@@ -26,12 +26,6 @@ academic-research-skills/
 
 These are instruction-based Agent Skills in the open `SKILL.md` format (see https://agentskills.io/specification). An agent with skills support can load either folder separately. Follow your agent's documented installation or import procedure; the correct destination differs across clients. Alternatively, upload or paste the relevant `SKILL.md` into a chat and ask the agent to follow it. Uploading these files to GitHub alone does not install or activate them in an agent.
 
-Examples:
-
-- 使用 `literature-review` skill，对 AI 生成内容的知识产权保护进行文献综述，优先检索25篇经典及重要近期文献，输出英文 Word、BibTeX 和证据矩阵。
-- 使用 `academic-presentation` skill，仅依据附件开题报告制作5页可编辑 PPTX，配套5分钟英文讲稿，不得添加报告之外的内容。
-- 先使用 `literature-review`，再使用 `academic-presentation`，将证据充分的文献综述转化为学术汇报。
-
 ## Scope and limitations
 
 No external executable scripts, credentials, private research files, or paper PDFs are included. Actual search, access, compilation, rendering and publication depend on the host agent's tools and permissions. The workflows require explicit disclosure of unavailable checks and incomplete results. No license is designated; the repository owner may choose one before public distribution.
